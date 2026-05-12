@@ -1,0 +1,850 @@
+[
+  {
+    "city": "Accra",
+    "slug": "accra",
+    "lat": 5.6037,
+    "lng": -0.1870,
+    "url": "https://music.apple.com/us/playlist/top-25-accra/pl.07ee0d128ca94d1986b3f753003db642",
+    "playlist_id": "pl.07ee0d128ca94d1986b3f753003db642"
+  },
+  {
+    "city": "Almaty",
+    "slug": "almaty",
+    "lat": 43.2220,
+    "lng": 76.8512,
+    "url": "https://music.apple.com/us/playlist/top-25-almaty/pl.be8b4f257fb14ec7953253c2d1cfda1a",
+    "playlist_id": "pl.be8b4f257fb14ec7953253c2d1cfda1a"
+  },
+  {
+    "city": "Atlanta",
+    "slug": "atlanta",
+    "lat": 33.7490,
+    "lng": -84.3880,
+    "url": "https://music.apple.com/us/playlist/top-25-atlanta/pl.b3b5a187ce4448f1b9143185c59d7609",
+    "playlist_id": "pl.b3b5a187ce4448f1b9143185c59d7609"
+  },
+  {
+    "city": "Auckland",
+    "slug": "auckland",
+    "lat": -36.8485,
+    "lng": 174.7633,
+    "url": "https://music.apple.com/us/playlist/top-25-auckland/pl.e263fe03552d4eb4aa790195b4bf95a5",
+    "playlist_id": "pl.e263fe03552d4eb4aa790195b4bf95a5"
+  },
+  {
+    "city": "Austin",
+    "slug": "austin",
+    "lat": 30.2672,
+    "lng": -97.7431,
+    "url": "https://music.apple.com/us/playlist/top-25-austin/pl.8446e04ee80c4ff79f3631bfd9d5c405",
+    "playlist_id": "pl.8446e04ee80c4ff79f3631bfd9d5c405"
+  },
+  {
+    "city": "Bangkok",
+    "slug": "bangkok",
+    "lat": 13.7563,
+    "lng": 100.5018,
+    "url": "https://music.apple.com/us/playlist/top-25-bangkok/pl.59fb2f733b5f4312821f8d7d83f934e1",
+    "playlist_id": "pl.59fb2f733b5f4312821f8d7d83f934e1"
+  },
+  {
+    "city": "Barcelona",
+    "slug": "barcelona",
+    "lat": 41.3874,
+    "lng": 2.1686,
+    "url": "https://music.apple.com/us/playlist/top-25-barcelona/pl.d6db0bf788df4d1c9b6059800769b473",
+    "playlist_id": "pl.d6db0bf788df4d1c9b6059800769b473"
+  },
+  {
+    "city": "Beijing",
+    "slug": "beijing",
+    "lat": 39.9042,
+    "lng": 116.4074,
+    "url": "https://music.apple.com/us/playlist/top-25-beijing/pl.85439c5739b547c6a805a0aede6a7865",
+    "playlist_id": "pl.85439c5739b547c6a805a0aede6a7865"
+  },
+  {
+    "city": "Bengaluru",
+    "slug": "bengaluru",
+    "lat": 12.9716,
+    "lng": 77.5946,
+    "url": "https://music.apple.com/us/playlist/top-25-bengaluru/pl.d77516976c03485186561deba65ef931",
+    "playlist_id": "pl.d77516976c03485186561deba65ef931"
+  },
+  {
+    "city": "Berlin",
+    "slug": "berlin",
+    "lat": 52.5200,
+    "lng": 13.4050,
+    "url": "https://music.apple.com/us/playlist/top-25-berlin/pl.184d7987ce334147bfd1511c050c1a23",
+    "playlist_id": "pl.184d7987ce334147bfd1511c050c1a23"
+  },
+  {
+    "city": "Birmingham",
+    "slug": "birmingham",
+    "lat": 52.4862,
+    "lng": -1.8904,
+    "url": "https://music.apple.com/us/playlist/top-25-birmingham/pl.85acf920ec884b50a29adc22439d75ea",
+    "playlist_id": "pl.85acf920ec884b50a29adc22439d75ea"
+  },
+  {
+    "city": "Bogota",
+    "slug": "bogot%C3%A1",
+    "lat": 4.7110,
+    "lng": -74.0721,
+    "url": "https://music.apple.com/us/playlist/top-25-bogot%C3%A1/pl.da9bcdcf4bbf46b09307106ed0b053a2",
+    "playlist_id": "pl.da9bcdcf4bbf46b09307106ed0b053a2"
+  },
+  {
+    "city": "Bordeaux",
+    "slug": "bordeaux",
+    "lat": 44.8378,
+    "lng": -0.5792,
+    "url": "https://music.apple.com/us/playlist/top-25-bordeaux/pl.13bb08c8ebe54a57ba58a111aa933825",
+    "playlist_id": "pl.13bb08c8ebe54a57ba58a111aa933825"
+  },
+  {
+    "city": "Brisbane",
+    "slug": "brisbane",
+    "lat": -27.4698,
+    "lng": 153.0251,
+    "url": "https://music.apple.com/us/playlist/top-25-brisbane/pl.5651c46f467049928c40ce5962628882",
+    "playlist_id": "pl.5651c46f467049928c40ce5962628882"
+  },
+  {
+    "city": "Budapest",
+    "slug": "budapest",
+    "lat": 47.4979,
+    "lng": 19.0402,
+    "url": "https://music.apple.com/us/playlist/top-25-budapest/pl.981d528988a7403584d17c324d38a554",
+    "playlist_id": "pl.981d528988a7403584d17c324d38a554"
+  },
+  {
+    "city": "Buenos Aires",
+    "slug": "buenos-aires",
+    "lat": -34.6037,
+    "lng": -58.3816,
+    "url": "https://music.apple.com/us/playlist/top-25-buenos-aires/pl.2c8d727a51474f14b10ca3753354a4c9",
+    "playlist_id": "pl.2c8d727a51474f14b10ca3753354a4c9"
+  },
+  {
+    "city": "Busan",
+    "slug": "busan",
+    "lat": 35.1796,
+    "lng": 129.0756,
+    "url": "https://music.apple.com/us/playlist/top-25-busan/pl.b4a7b0c2558941f68b329cde7774139a",
+    "playlist_id": "pl.b4a7b0c2558941f68b329cde7774139a"
+  },
+  {
+    "city": "Calgary",
+    "slug": "calgary",
+    "lat": 51.0447,
+    "lng": -114.0719,
+    "url": "https://music.apple.com/us/playlist/top-25-calgary/pl.fef64d04d26546139db3ec04442f8166",
+    "playlist_id": "pl.fef64d04d26546139db3ec04442f8166"
+  },
+  {
+    "city": "Cape Town",
+    "slug": "cape-town",
+    "lat": -33.9249,
+    "lng": 18.4241,
+    "url": "https://music.apple.com/us/playlist/top-25-cape-town/pl.e9d4d8feae3e45889e0992b305d369a0",
+    "playlist_id": "pl.e9d4d8feae3e45889e0992b305d369a0"
+  },
+  {
+    "city": "Chengdu",
+    "slug": "chengdu",
+    "lat": 30.5728,
+    "lng": 104.0668,
+    "url": "https://music.apple.com/us/playlist/top-25-chengdu/pl.a91e9af475e447fcb7252f6e0a5aa72e",
+    "playlist_id": "pl.a91e9af475e447fcb7252f6e0a5aa72e"
+  },
+  {
+    "city": "Chicago",
+    "slug": "chicago",
+    "lat": 41.8781,
+    "lng": -87.6298,
+    "url": "https://music.apple.com/us/playlist/top-25-chicago/pl.f083772167b24f5a9d691e3c3e16f968",
+    "playlist_id": "pl.f083772167b24f5a9d691e3c3e16f968"
+  },
+  {
+    "city": "Cologne",
+    "slug": "cologne",
+    "lat": 50.9375,
+    "lng": 6.9603,
+    "url": "https://music.apple.com/us/playlist/top-25-cologne/pl.1dda1db8daa3413a9b413c1705c51c86",
+    "playlist_id": "pl.1dda1db8daa3413a9b413c1705c51c86"
+  },
+  {
+    "city": "Copenhagen",
+    "slug": "copenhagen",
+    "lat": 55.6761,
+    "lng": 12.5683,
+    "url": "https://music.apple.com/us/playlist/top-25-copenhagen/pl.cbd8f3e414434fe4a1992536cdcb6560",
+    "playlist_id": "pl.cbd8f3e414434fe4a1992536cdcb6560"
+  },
+  {
+    "city": "Dallas",
+    "slug": "dallas",
+    "lat": 32.7767,
+    "lng": -96.7970,
+    "url": "https://music.apple.com/us/playlist/top-25-dallas/pl.799ecd771f3944df818876a9681f5548",
+    "playlist_id": "pl.799ecd771f3944df818876a9681f5548"
+  },
+  {
+    "city": "Delhi",
+    "slug": "delhi",
+    "lat": 28.7041,
+    "lng": 77.1025,
+    "url": "https://music.apple.com/us/playlist/top-25-delhi/pl.8f35027eb4f5434691799f18390d885f",
+    "playlist_id": "pl.8f35027eb4f5434691799f18390d885f"
+  },
+  {
+    "city": "Denver",
+    "slug": "denver",
+    "lat": 39.7392,
+    "lng": -104.9903,
+    "url": "https://music.apple.com/us/playlist/top-25-denver/pl.c5d2d35139864f51b851191ffa460171",
+    "playlist_id": "pl.c5d2d35139864f51b851191ffa460171"
+  },
+  {
+    "city": "Detroit",
+    "slug": "detroit",
+    "lat": 42.3314,
+    "lng": -83.0458,
+    "url": "https://music.apple.com/us/playlist/top-25-detroit/pl.8efc1650d4a841f8808a522b47893f07",
+    "playlist_id": "pl.8efc1650d4a841f8808a522b47893f07"
+  },
+  {
+    "city": "Dubai",
+    "slug": "dubai",
+    "lat": 25.2048,
+    "lng": 55.2708,
+    "url": "https://music.apple.com/us/playlist/top-25-dubai/pl.279924c10b4d47a9babe425ee0aa01ca",
+    "playlist_id": "pl.279924c10b4d47a9babe425ee0aa01ca"
+  },
+  {
+    "city": "Dublin",
+    "slug": "dublin",
+    "lat": 53.3498,
+    "lng": -6.2603,
+    "url": "https://music.apple.com/us/playlist/top-25-dublin/pl.e2591c23323141f58e673da15145b2b7",
+    "playlist_id": "pl.e2591c23323141f58e673da15145b2b7"
+  },
+  {
+    "city": "Durban",
+    "slug": "durban",
+    "lat": -29.8587,
+    "lng": 31.0218,
+    "url": "https://music.apple.com/us/playlist/top-25-durban/pl.d2995c79b8d14649ab0f96b877e18b34",
+    "playlist_id": "pl.d2995c79b8d14649ab0f96b877e18b34"
+  },
+  {
+    "city": "Edmonton",
+    "slug": "edmonton",
+    "lat": 53.5461,
+    "lng": -113.4938,
+    "url": "https://music.apple.com/us/playlist/top-25-edmonton/pl.56a5fa31251646a4bc63d6ddf5796b81",
+    "playlist_id": "pl.56a5fa31251646a4bc63d6ddf5796b81"
+  },
+  {
+    "city": "Frankfurt",
+    "slug": "frankfurt",
+    "lat": 50.1109,
+    "lng": 8.6821,
+    "url": "https://music.apple.com/us/playlist/top-25-frankfurt/pl.08430981d3064b7e814d7939d7ae37dc",
+    "playlist_id": "pl.08430981d3064b7e814d7939d7ae37dc"
+  },
+  {
+    "city": "Fukuoka",
+    "slug": "fukuoka",
+    "lat": 33.5904,
+    "lng": 130.4017,
+    "url": "https://music.apple.com/us/playlist/top-25-fukuoka/pl.bea9262a64c24cfb9017157a04c45e3d",
+    "playlist_id": "pl.bea9262a64c24cfb9017157a04c45e3d"
+  },
+  {
+    "city": "Glasgow",
+    "slug": "glasgow",
+    "lat": 55.8642,
+    "lng": -4.2518,
+    "url": "https://music.apple.com/us/playlist/top-25-glasgow/pl.c03b2a96081545ec91c96afcc65ea947",
+    "playlist_id": "pl.c03b2a96081545ec91c96afcc65ea947"
+  },
+  {
+    "city": "Guadalajara",
+    "slug": "guadalajara",
+    "lat": 20.6597,
+    "lng": -103.3496,
+    "url": "https://music.apple.com/us/playlist/top-25-guadalajara/pl.e14841f3daf24aafb292466ad010eba9",
+    "playlist_id": "pl.e14841f3daf24aafb292466ad010eba9"
+  },
+  {
+    "city": "Guangzhou",
+    "slug": "guangzhou",
+    "lat": 23.1291,
+    "lng": 113.2644,
+    "url": "https://music.apple.com/us/playlist/top-25-guangzhou/pl.5b45c8decd4c4c40b40239136fe5b9ff",
+    "playlist_id": "pl.5b45c8decd4c4c40b40239136fe5b9ff"
+  },
+  {
+    "city": "Guatemala City",
+    "slug": "guatemala-city",
+    "lat": 14.6349,
+    "lng": -90.5069,
+    "url": "https://music.apple.com/us/playlist/top-25-guatemala-city/pl.c8bd5ed3bf8e4ffc9acc4b7d2512a206",
+    "playlist_id": "pl.c8bd5ed3bf8e4ffc9acc4b7d2512a206"
+  },
+  {
+    "city": "Hamburg",
+    "slug": "hamburg",
+    "lat": 53.5511,
+    "lng": 9.9937,
+    "url": "https://music.apple.com/us/playlist/top-25-hamburg/pl.d2c36a139cb2434caf238d3610743a38",
+    "playlist_id": "pl.d2c36a139cb2434caf238d3610743a38"
+  },
+  {
+    "city": "Honolulu",
+    "slug": "honolulu",
+    "lat": 21.3069,
+    "lng": -157.8583,
+    "url": "https://music.apple.com/us/playlist/top-25-honolulu/pl.1f48d456fa8746b8b52a7cb276f2a166",
+    "playlist_id": "pl.1f48d456fa8746b8b52a7cb276f2a166"
+  },
+  {
+    "city": "Houston",
+    "slug": "houston",
+    "lat": 29.7604,
+    "lng": -95.3698,
+    "url": "https://music.apple.com/us/playlist/top-25-houston/pl.ea546ec49995444790e54096673b8dce",
+    "playlist_id": "pl.ea546ec49995444790e54096673b8dce"
+  },
+  {
+    "city": "Istanbul",
+    "slug": "istanbul",
+    "lat": 41.0082,
+    "lng": 28.9784,
+    "url": "https://music.apple.com/us/playlist/top-25-istanbul/pl.d083a9d82deb4057b7e4be20921f7e0a",
+    "playlist_id": "pl.d083a9d82deb4057b7e4be20921f7e0a"
+  },
+  {
+    "city": "Jakarta",
+    "slug": "jakarta",
+    "lat": -6.2088,
+    "lng": 106.8456,
+    "url": "https://music.apple.com/us/playlist/top-25-jakarta/pl.7e6336e0dc274436a4403699c39ecea8",
+    "playlist_id": "pl.7e6336e0dc274436a4403699c39ecea8"
+  },
+  {
+    "city": "Johannesburg",
+    "slug": "johannesburg",
+    "lat": -26.2041,
+    "lng": 28.0473,
+    "url": "https://music.apple.com/us/playlist/top-25-johannesburg/pl.1b99e63d957149acbf0989700687514d",
+    "playlist_id": "pl.1b99e63d957149acbf0989700687514d"
+  },
+  {
+    "city": "Kingston",
+    "slug": "kingston",
+    "lat": 18.0179,
+    "lng": -76.8099,
+    "url": "https://music.apple.com/us/playlist/top-25-kingston/pl.66938025d1cf488093eeaee2b93b888b",
+    "playlist_id": "pl.66938025d1cf488093eeaee2b93b888b"
+  },
+  {
+    "city": "Kuala Lumpur",
+    "slug": "kuala-lumpur",
+    "lat": 3.1390,
+    "lng": 101.6869,
+    "url": "https://music.apple.com/us/playlist/top-25-kuala-lumpur/pl.747fb128283b4ad89c59b369ee26bb61",
+    "playlist_id": "pl.747fb128283b4ad89c59b369ee26bb61"
+  },
+  {
+    "city": "Kyiv",
+    "slug": "kyiv",
+    "lat": 50.4501,
+    "lng": 30.5234,
+    "url": "https://music.apple.com/us/playlist/top-25-kyiv/pl.93a6b48743a64f199a6bc27fc4045d97",
+    "playlist_id": "pl.93a6b48743a64f199a6bc27fc4045d97"
+  },
+  {
+    "city": "Kyoto",
+    "slug": "kyoto",
+    "lat": 35.0116,
+    "lng": 135.7681,
+    "url": "https://music.apple.com/us/playlist/top-25-kyoto/pl.f716bbb2513545b4863434013f887471",
+    "playlist_id": "pl.f716bbb2513545b4863434013f887471"
+  },
+  {
+    "city": "Lagos",
+    "slug": "lagos",
+    "lat": 6.5244,
+    "lng": 3.3792,
+    "url": "https://music.apple.com/us/playlist/top-25-lagos/pl.cc32def4ec1349e8ba011c9c357d40ed",
+    "playlist_id": "pl.cc32def4ec1349e8ba011c9c357d40ed"
+  },
+  {
+    "city": "Lima",
+    "slug": "lima",
+    "lat": -12.0464,
+    "lng": -77.0428,
+    "url": "https://music.apple.com/us/playlist/top-25-lima/pl.c944f9c7105e466bae3bb0281519b4c6",
+    "playlist_id": "pl.c944f9c7105e466bae3bb0281519b4c6"
+  },
+  {
+    "city": "Liverpool",
+    "slug": "liverpool",
+    "lat": 53.4084,
+    "lng": -2.9916,
+    "url": "https://music.apple.com/us/playlist/top-25-liverpool/pl.d16da78e112c47b687aafae89d1b7639",
+    "playlist_id": "pl.d16da78e112c47b687aafae89d1b7639"
+  },
+  {
+    "city": "London",
+    "slug": "london",
+    "lat": 51.5074,
+    "lng": -0.1278,
+    "url": "https://music.apple.com/us/playlist/top-25-london/pl.d50f89dc1bbe47eba03caec1fe6280db",
+    "playlist_id": "pl.d50f89dc1bbe47eba03caec1fe6280db"
+  },
+  {
+    "city": "Los Angeles",
+    "slug": "los-angeles",
+    "lat": 34.0522,
+    "lng": -118.2437,
+    "url": "https://music.apple.com/us/playlist/top-25-los-angeles/pl.a42d6fd3917f4445b18468109d27f201",
+    "playlist_id": "pl.a42d6fd3917f4445b18468109d27f201"
+  },
+  {
+    "city": "Lyon",
+    "slug": "lyon",
+    "lat": 45.7640,
+    "lng": 4.8357,
+    "url": "https://music.apple.com/us/playlist/top-25-lyon/pl.9a8d6f52883f462a92c0503be3fbedb8",
+    "playlist_id": "pl.9a8d6f52883f462a92c0503be3fbedb8"
+  },
+  {
+    "city": "Madrid",
+    "slug": "madrid",
+    "lat": 40.4168,
+    "lng": -3.7038,
+    "url": "https://music.apple.com/us/playlist/top-25-madrid/pl.cc2b9134a7a94b1e84a5db59b70efc81",
+    "playlist_id": "pl.cc2b9134a7a94b1e84a5db59b70efc81"
+  },
+  {
+    "city": "Manchester",
+    "slug": "manchester",
+    "lat": 53.4808,
+    "lng": -2.2426,
+    "url": "https://music.apple.com/us/playlist/top-25-manchester/pl.673eda3261c74d4dbaa61689203b0a2f",
+    "playlist_id": "pl.673eda3261c74d4dbaa61689203b0a2f"
+  },
+  {
+    "city": "Manila",
+    "slug": "manila",
+    "lat": 14.5995,
+    "lng": 120.9842,
+    "url": "https://music.apple.com/us/playlist/top-25-manila/pl.5d2984c17afd43bdae1abc3b07ee18f9",
+    "playlist_id": "pl.5d2984c17afd43bdae1abc3b07ee18f9"
+  },
+  {
+    "city": "Marseille",
+    "slug": "marseille",
+    "lat": 43.2965,
+    "lng": 5.3698,
+    "url": "https://music.apple.com/us/playlist/top-25-marseille/pl.7a4de42a661b41438c0d3e5708307952",
+    "playlist_id": "pl.7a4de42a661b41438c0d3e5708307952"
+  },
+  {
+    "city": "Medellin",
+    "slug": "medell%C3%ADn",
+    "lat": 6.2476,
+    "lng": -75.5658,
+    "url": "https://music.apple.com/us/playlist/top-25-medell%C3%ADn/pl.ae25864d6c0b4da398b1d5368479e9c1",
+    "playlist_id": "pl.ae25864d6c0b4da398b1d5368479e9c1"
+  },
+  {
+    "city": "Melbourne",
+    "slug": "melbourne",
+    "lat": -37.8136,
+    "lng": 144.9631,
+    "url": "https://music.apple.com/us/playlist/top-25-melbourne/pl.9dac7c2d37d846f0a1c60cb3b9c3707b",
+    "playlist_id": "pl.9dac7c2d37d846f0a1c60cb3b9c3707b"
+  },
+  {
+    "city": "Mexico City",
+    "slug": "mexico-city",
+    "lat": 19.4326,
+    "lng": -99.1332,
+    "url": "https://music.apple.com/us/playlist/top-25-mexico-city/pl.9d34e8222dd34766804d5b3e4f329f04",
+    "playlist_id": "pl.9d34e8222dd34766804d5b3e4f329f04"
+  },
+  {
+    "city": "Miami",
+    "slug": "miami",
+    "lat": 25.7617,
+    "lng": -80.1918,
+    "url": "https://music.apple.com/us/playlist/top-25-miami/pl.1b1c79dc0a0f4ce2a15860d358d03f68",
+    "playlist_id": "pl.1b1c79dc0a0f4ce2a15860d358d03f68"
+  },
+  {
+    "city": "Milan",
+    "slug": "milan",
+    "lat": 45.4642,
+    "lng": 9.1900,
+    "url": "https://music.apple.com/us/playlist/top-25-milan/pl.c16207854c324cd1822c2632215c1fb3",
+    "playlist_id": "pl.c16207854c324cd1822c2632215c1fb3"
+  },
+  {
+    "city": "Monterrey",
+    "slug": "monterrey",
+    "lat": 25.6866,
+    "lng": -100.3161,
+    "url": "https://music.apple.com/us/playlist/top-25-monterrey/pl.3e312e7513c74051a3f0e1292c7b3e6c",
+    "playlist_id": "pl.3e312e7513c74051a3f0e1292c7b3e6c"
+  },
+  {
+    "city": "Montreal",
+    "slug": "montr%C3%A9al",
+    "lat": 45.5017,
+    "lng": -73.5673,
+    "url": "https://music.apple.com/us/playlist/top-25-montr%C3%A9al/pl.e3cdac4d93b64b1091d6ea1185f738e5",
+    "playlist_id": "pl.e3cdac4d93b64b1091d6ea1185f738e5"
+  },
+  {
+    "city": "Mumbai",
+    "slug": "mumbai",
+    "lat": 19.0760,
+    "lng": 72.8777,
+    "url": "https://music.apple.com/us/playlist/top-25-mumbai/pl.db537759ae3341eaa600bc5482209f7c",
+    "playlist_id": "pl.db537759ae3341eaa600bc5482209f7c"
+  },
+  {
+    "city": "Munich",
+    "slug": "munich",
+    "lat": 48.1351,
+    "lng": 11.5820,
+    "url": "https://music.apple.com/us/playlist/top-25-munich/pl.6c442d057f374a16bd8afa917058382c",
+    "playlist_id": "pl.6c442d057f374a16bd8afa917058382c"
+  },
+  {
+    "city": "Nagoya",
+    "slug": "nagoya",
+    "lat": 35.1815,
+    "lng": 136.9066,
+    "url": "https://music.apple.com/us/playlist/top-25-nagoya/pl.235f817dd6a045d9b7baceabe0bd2b2a",
+    "playlist_id": "pl.235f817dd6a045d9b7baceabe0bd2b2a"
+  },
+  {
+    "city": "Naha",
+    "slug": "naha",
+    "lat": 26.3344,
+    "lng": 127.7671,
+    "url": "https://music.apple.com/us/playlist/top-25-naha/pl.f22dff1bc62742a3b27a365c67d78657",
+    "playlist_id": "pl.f22dff1bc62742a3b27a365c67d78657"
+  },
+  {
+    "city": "Nairobi",
+    "slug": "nairobi",
+    "lat": -1.2921,
+    "lng": 36.8219,
+    "url": "https://music.apple.com/us/playlist/top-25-nairobi/pl.5d6f621aee9b420887ee2c5cdf0bbbeb",
+    "playlist_id": "pl.5d6f621aee9b420887ee2c5cdf0bbbeb"
+  },
+  {
+    "city": "Naples",
+    "slug": "naples",
+    "lat": 40.8518,
+    "lng": 14.2681,
+    "url": "https://music.apple.com/us/playlist/top-25-naples/pl.b5362aadc3954d57881a06ae5f96b79c",
+    "playlist_id": "pl.b5362aadc3954d57881a06ae5f96b79c"
+  },
+  {
+    "city": "Nashville",
+    "slug": "nashville",
+    "lat": 36.1627,
+    "lng": -86.7816,
+    "url": "https://music.apple.com/us/playlist/top-25-nashville/pl.b575f5d5635a4c64982a658f8ae5ec2a",
+    "playlist_id": "pl.b575f5d5635a4c64982a658f8ae5ec2a"
+  },
+  {
+    "city": "New York City",
+    "slug": "new-york-city",
+    "lat": 40.7128,
+    "lng": -74.0060,
+    "url": "https://music.apple.com/us/playlist/top-25-new-york-city/pl.a88b5c26caea48a59484370b6f79c9df",
+    "playlist_id": "pl.a88b5c26caea48a59484370b6f79c9df"
+  },
+  {
+    "city": "Osaka",
+    "slug": "osaka",
+    "lat": 34.6937,
+    "lng": 135.5023,
+    "url": "https://music.apple.com/us/playlist/top-25-osaka/pl.3f22ec9c90ce447d87c61762c9876726",
+    "playlist_id": "pl.3f22ec9c90ce447d87c61762c9876726"
+  },
+  {
+    "city": "Ottawa",
+    "slug": "ottawa",
+    "lat": 45.4215,
+    "lng": -75.6972,
+    "url": "https://music.apple.com/us/playlist/top-25-ottawa/pl.92644cd959c34639be5c6819d2897c80",
+    "playlist_id": "pl.92644cd959c34639be5c6819d2897c80"
+  },
+  {
+    "city": "Paris",
+    "slug": "paris",
+    "lat": 48.8566,
+    "lng": 2.3522,
+    "url": "https://music.apple.com/us/playlist/top-25-paris/pl.ab3e1b83c13744aa958ba2b334ba0e6d",
+    "playlist_id": "pl.ab3e1b83c13744aa958ba2b334ba0e6d"
+  },
+  {
+    "city": "Philadelphia",
+    "slug": "philadelphia",
+    "lat": 39.9526,
+    "lng": -75.1652,
+    "url": "https://music.apple.com/us/playlist/top-25-philadelphia/pl.78cb14d465ce4ca8a468a587a63ccf07",
+    "playlist_id": "pl.78cb14d465ce4ca8a468a587a63ccf07"
+  },
+  {
+    "city": "Phoenix",
+    "slug": "phoenix",
+    "lat": 33.4484,
+    "lng": -112.0740,
+    "url": "https://music.apple.com/us/playlist/top-25-phoenix/pl.9ae13a633c7e419096f13cfb717e42d4",
+    "playlist_id": "pl.9ae13a633c7e419096f13cfb717e42d4"
+  },
+  {
+    "city": "Prague",
+    "slug": "prague",
+    "lat": 50.0755,
+    "lng": 14.4378,
+    "url": "https://music.apple.com/us/playlist/top-25-prague/pl.b3130356e03a45d095db834a0cf899cd",
+    "playlist_id": "pl.b3130356e03a45d095db834a0cf899cd"
+  },
+  {
+    "city": "Quebec City",
+    "slug": "qu%C3%A9bec-city",
+    "lat": 46.8139,
+    "lng": -71.2080,
+    "url": "https://music.apple.com/us/playlist/top-25-qu%C3%A9bec-city/pl.16fd373e7ff04847bf7ed879ef463b63",
+    "playlist_id": "pl.16fd373e7ff04847bf7ed879ef463b63"
+  },
+  {
+    "city": "Rio De Janeiro",
+    "slug": "rio-de-janeiro",
+    "lat": -22.9068,
+    "lng": -43.1729,
+    "url": "https://music.apple.com/us/playlist/top-25-rio-de-janeiro/pl.6d0ecb499dd240fa932efc853c126c09",
+    "playlist_id": "pl.6d0ecb499dd240fa932efc853c126c09"
+  },
+  {
+    "city": "Riyadh",
+    "slug": "riyadh",
+    "lat": 24.7136,
+    "lng": 46.6753,
+    "url": "https://music.apple.com/us/playlist/top-25-riyadh/pl.049471cc71774ed194b15c09ae808415",
+    "playlist_id": "pl.049471cc71774ed194b15c09ae808415"
+  },
+  {
+    "city": "Rome",
+    "slug": "rome",
+    "lat": 41.9028,
+    "lng": 12.4964,
+    "url": "https://music.apple.com/us/playlist/top-25-rome/pl.d27acd4d4be440a1a2a5de5893765aa7",
+    "playlist_id": "pl.d27acd4d4be440a1a2a5de5893765aa7"
+  },
+  {
+    "city": "Sao Paulo",
+    "slug": "s%C3%A3o-paulo",
+    "lat": -23.5505,
+    "lng": -46.6333,
+    "url": "https://music.apple.com/us/playlist/top-25-s%C3%A3o-paulo/pl.cca40e56028b4690bcb225196676947f",
+    "playlist_id": "pl.cca40e56028b4690bcb225196676947f"
+  },
+  {
+    "city": "San Diego",
+    "slug": "san-diego",
+    "lat": 32.7157,
+    "lng": -117.1611,
+    "url": "https://music.apple.com/us/playlist/top-25-san-diego/pl.5f853ea66be94055a9d03637c1675a01",
+    "playlist_id": "pl.5f853ea66be94055a9d03637c1675a01"
+  },
+  {
+    "city": "San Francisco",
+    "slug": "san-francisco",
+    "lat": 37.7749,
+    "lng": -122.4194,
+    "url": "https://music.apple.com/us/playlist/top-25-san-francisco/pl.0f2ba910f3a64209933184678f99d6cd",
+    "playlist_id": "pl.0f2ba910f3a64209933184678f99d6cd"
+  },
+  {
+    "city": "San Jose",
+    "slug": "san-jos%C3%A9",
+    "lat": 9.9281,
+    "lng": -84.0907,
+    "url": "https://music.apple.com/us/playlist/top-25-san-jos%C3%A9/pl.00fc149058624fb5b3cb83433591902c",
+    "playlist_id": "pl.00fc149058624fb5b3cb83433591902c"
+  },
+  {
+    "city": "San Juan",
+    "slug": "san-juan",
+    "lat": 18.4655,
+    "lng": -66.1057,
+    "url": "https://music.apple.com/us/playlist/top-25-san-juan/pl.2227df646d5d4c53808310928a8d503a",
+    "playlist_id": "pl.2227df646d5d4c53808310928a8d503a"
+  },
+  {
+    "city": "Santiago",
+    "slug": "santiago",
+    "lat": -33.4489,
+    "lng": -70.6693,
+    "url": "https://music.apple.com/us/playlist/top-25-santiago/pl.380fee33e8384482b74335bb9cbac622",
+    "playlist_id": "pl.380fee33e8384482b74335bb9cbac622"
+  },
+  {
+    "city": "Santo Domingo",
+    "slug": "santo-domingo",
+    "lat": 18.4861,
+    "lng": -69.9312,
+    "url": "https://music.apple.com/us/playlist/top-25-santo-domingo/pl.52435088aff245edad88f5b5cf0fc47b",
+    "playlist_id": "pl.52435088aff245edad88f5b5cf0fc47b"
+  },
+  {
+    "city": "Sapporo",
+    "slug": "sapporo",
+    "lat": 43.0618,
+    "lng": 141.3545,
+    "url": "https://music.apple.com/us/playlist/top-25-sapporo/pl.c85aa505878843e0be395439e1e62e85",
+    "playlist_id": "pl.c85aa505878843e0be395439e1e62e85"
+  },
+  {
+    "city": "Seattle",
+    "slug": "seattle",
+    "lat": 47.6062,
+    "lng": -122.3321,
+    "url": "https://music.apple.com/us/playlist/top-25-seattle/pl.3ca6b5a302c44ee0b67b7a18bd914686",
+    "playlist_id": "pl.3ca6b5a302c44ee0b67b7a18bd914686"
+  },
+  {
+    "city": "Sendai",
+    "slug": "sendai",
+    "lat": 38.2682,
+    "lng": 140.8694,
+    "url": "https://music.apple.com/us/playlist/top-25-sendai/pl.930e46fa2cd149f2bbe09f8b8966c149",
+    "playlist_id": "pl.930e46fa2cd149f2bbe09f8b8966c149"
+  },
+  {
+    "city": "Seoul",
+    "slug": "seoul",
+    "lat": 37.5665,
+    "lng": 126.9780,
+    "url": "https://music.apple.com/us/playlist/top-25-seoul/pl.d6f003a501da4b3c9d33b0c7b8cfa0ae",
+    "playlist_id": "pl.d6f003a501da4b3c9d33b0c7b8cfa0ae"
+  },
+  {
+    "city": "Shanghai",
+    "slug": "shanghai",
+    "lat": 31.2304,
+    "lng": 121.4737,
+    "url": "https://music.apple.com/us/playlist/top-25-shanghai/pl.4cc86bb8172b45f4a2f4aec473176320",
+    "playlist_id": "pl.4cc86bb8172b45f4a2f4aec473176320"
+  },
+  {
+    "city": "Sydney",
+    "slug": "sydney",
+    "lat": -33.8688,
+    "lng": 151.2093,
+    "url": "https://music.apple.com/us/playlist/top-25-sydney/pl.3a862f5540f44d6baa96db6b2888c751",
+    "playlist_id": "pl.3a862f5540f44d6baa96db6b2888c751"
+  },
+  {
+    "city": "Taipei",
+    "slug": "taipei",
+    "lat": 25.0330,
+    "lng": 121.5654,
+    "url": "https://music.apple.com/us/playlist/top-25-taipei/pl.370b1f4caa54400cbbb36e0585f10565",
+    "playlist_id": "pl.370b1f4caa54400cbbb36e0585f10565"
+  },
+  {
+    "city": "Tel Aviv",
+    "slug": "tel-aviv",
+    "lat": 32.0853,
+    "lng": 34.7818,
+    "url": "https://music.apple.com/us/playlist/top-25-tel-aviv/pl.8b96d5abac044af08b112b785dd7f8d0",
+    "playlist_id": "pl.8b96d5abac044af08b112b785dd7f8d0"
+  },
+  {
+    "city": "Tokyo",
+    "slug": "tokyo",
+    "lat": 35.6762,
+    "lng": 139.6503,
+    "url": "https://music.apple.com/us/playlist/top-25-tokyo/pl.b00965bf8c6c4be8b4721e9293e8ceab",
+    "playlist_id": "pl.b00965bf8c6c4be8b4721e9293e8ceab"
+  },
+  {
+    "city": "Toronto",
+    "slug": "toronto",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "url": "https://music.apple.com/us/playlist/top-25-toronto/pl.14144d2c98604927ac05f222f8bafeb1",
+    "playlist_id": "pl.14144d2c98604927ac05f222f8bafeb1"
+  },
+  {
+    "city": "Vancouver",
+    "slug": "vancouver",
+    "lat": 49.2827,
+    "lng": -123.1207,
+    "url": "https://music.apple.com/us/playlist/top-25-vancouver/pl.4c17ccf006634d67b09aaac56f22d200",
+    "playlist_id": "pl.4c17ccf006634d67b09aaac56f22d200"
+  },
+  {
+    "city": "Vienna",
+    "slug": "vienna",
+    "lat": 48.2082,
+    "lng": 16.3738,
+    "url": "https://music.apple.com/us/playlist/top-25-vienna/pl.bc9c90efdedf46e1ac08556016a7b241",
+    "playlist_id": "pl.bc9c90efdedf46e1ac08556016a7b241"
+  },
+  {
+    "city": "Warsaw",
+    "slug": "warsaw",
+    "lat": 52.2297,
+    "lng": 21.0122,
+    "url": "https://music.apple.com/us/playlist/top-25-warsaw/pl.35b707db95154ba08be6bcb68772d213",
+    "playlist_id": "pl.35b707db95154ba08be6bcb68772d213"
+  },
+  {
+    "city": "Washington D C",
+    "slug": "washington-d-c",
+    "lat": 38.9072,
+    "lng": -77.0369,
+    "url": "https://music.apple.com/us/playlist/top-25-washington-d-c/pl.cd75d00c00f246bc8365ae7f9ffcf7b9",
+    "playlist_id": "pl.cd75d00c00f246bc8365ae7f9ffcf7b9"
+  },
+  {
+    "city": "Winnipeg",
+    "slug": "winnipeg",
+    "lat": 49.8951,
+    "lng": -97.1384,
+    "url": "https://music.apple.com/us/playlist/top-25-winnipeg/pl.9e0ca1fb120f43489de15c99e8a93115",
+    "playlist_id": "pl.9e0ca1fb120f43489de15c99e8a93115"
+  },
+  {
+    "city": "Wuhan",
+    "slug": "wuhan",
+    "lat": 30.5928,
+    "lng": 114.3055,
+    "url": "https://music.apple.com/us/playlist/top-25-wuhan/pl.1812e61fc0d940dd988461238cc8a6b2",
+    "playlist_id": "pl.1812e61fc0d940dd988461238cc8a6b2"
+  },
+  {
+    "city": "Zurich",
+    "slug": "z%C3%BCrich",
+    "lat": 47.3769,
+    "lng": 8.5417,
+    "url": "https://music.apple.com/us/playlist/top-25-z%C3%BCrich/pl.5c4bce317a8c4483a12c62bff03c3ba0",
+    "playlist_id": "pl.5c4bce317a8c4483a12c62bff03c3ba0"
+  }
+]

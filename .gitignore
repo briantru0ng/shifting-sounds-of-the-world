@@ -1,3 +1,10 @@
+# Node
+node_modules/
+dist/
+
+# Generated snapshots (regenerate with: npm run generate-snapshots)
+public/snapshots/
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
