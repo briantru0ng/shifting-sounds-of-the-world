@@ -1,18 +1,19 @@
 import type { GenreColors } from "../types";
+import { HEATMAP_GENRES, OTHER_KEY } from "../constants";
 
 interface Props {
   genreColors: GenreColors;
 }
 
-export default function Legend({ genreColors }: Props) {
-  const entries = Object.entries(genreColors);
+const DISPLAY_GENRES: readonly string[] = [...HEATMAP_GENRES, OTHER_KEY];
 
+export default function Legend({ genreColors }: Props) {
   return (
     <div style={styles.container}>
       <div style={styles.title}>Genres</div>
-      {entries.map(([genre, color]) => (
+      {DISPLAY_GENRES.map((genre) => (
         <div key={genre} style={styles.item}>
-          <span style={{ ...styles.dot, background: color }} />
+          <span style={{ ...styles.dot, background: genreColors[genre] || "#95A5A6" }} />
           <span style={styles.label}>{genre}</span>
         </div>
       ))}

@@ -2,13 +2,26 @@ import { useEffect, useRef } from "react";
 import GlobeGL from "globe.gl";
 import type { GlobeInstance } from "globe.gl";
 import type { CitySnapshot, GenreColors } from "../types";
+import { HEATMAP_GENRES, OTHER_KEY } from "../constants";
 
 interface Props {
   data: CitySnapshot[];
   genreColors: GenreColors;
 }
 
-interface HeatPoint {
+interface HeatmapPoint {
+  lat: number;
+  lng: number;
+  weight: number;
+}
+
+interface GenreHeatmap {
+  genre: string;
+  color: string;
+  points: HeatmapPoint[];
+}
+
+interface CityMarker {
   lat: number;
   lng: number;
   altitude: number;
@@ -19,61 +32,82 @@ interface HeatPoint {
 
 const DEFAULT_COLOR = "#95A5A6";
 
-function hexToRgba(hex: string, alpha: number): string {
+function makeColorFn(hex: string): (t: number) => string {
   const r = parseInt(hex.slice(1, 3), 16);
   const g = parseInt(hex.slice(3, 5), 16);
   const b = parseInt(hex.slice(5, 7), 16);
-  return `rgba(${r},${g},${b},${alpha.toFixed(2)})`;
+
+  return (t: number) => {
+    const alpha = Math.min(t * 0.85, 0.75);
+    return `rgba(${r},${g},${b},${alpha.toFixed(3)})`;
+  };
 }
 
-function buildPoints(
+function buildHeatmaps(
   data: CitySnapshot[],
   genreColors: GenreColors
-): HeatPoint[] {
-  const points: HeatPoint[] = [];
+): GenreHeatmap[] {
+  const heatmapGenreSet = new Set<string>(HEATMAP_GENRES);
+  const buckets = new Map<string, HeatmapPoint[]>();
+
+  for (const genre of HEATMAP_GENRES) {
+    buckets.set(genre, []);
+  }
+  buckets.set(OTHER_KEY, []);
 
   for (const city of data) {
-    // Build tooltip for city center marker
+    for (const slice of city.genres) {
+      if (slice.pct < 0.02) continue;
+
+      const bucket = heatmapGenreSet.has(slice.genre)
+        ? slice.genre
+        : OTHER_KEY;
+
+      buckets.get(bucket)!.push({
+        lat: city.lat,
+        lng: city.lng,
+        weight: slice.pct,
+      });
+    }
+  }
+
+  const heatmaps: GenreHeatmap[] = [];
+  for (const [genre, points] of buckets) {
+    if (points.length === 0) continue;
+    heatmaps.push({
+      genre,
+      color: genreColors[genre] || DEFAULT_COLOR,
+      points,
+    });
+  }
+
+  return heatmaps;
+}
+
+function buildCityMarkers(
+  data: CitySnapshot[],
+  genreColors: GenreColors
+): CityMarker[] {
+  return data.map((city) => {
     const lines = city.genres
       .map(
         (g) =>
           `<span style="color:${genreColors[g.genre] || DEFAULT_COLOR}">${g.genre}</span> ${Math.round(g.pct * 100)}%`
       )
       .join("<br/>");
-    const tooltip = `<div style="text-align:center;font-family:system-ui;font-size:12px;color:#fff;background:rgba(0,0,0,0.85);padding:6px 10px;border-radius:6px;line-height:1.5;">
+    const label = `<div style="text-align:center;font-family:system-ui;font-size:12px;color:#fff;background:rgba(0,0,0,0.85);padding:6px 10px;border-radius:6px;line-height:1.5;">
       <strong>${city.city}</strong><br/>${lines}
     </div>`;
 
-    // Heatmap blobs: large, semi-transparent colored discs (thin cylinders)
-    for (const slice of city.genres) {
-      if (slice.pct < 0.02) continue;
-
-      const color = genreColors[slice.genre] || DEFAULT_COLOR;
-      const alpha = 0.25 + slice.pct * 0.4;
-      const radius = 0.8 + slice.pct * 2.5;
-
-      points.push({
-        lat: city.lat,
-        lng: city.lng,
-        altitude: 0.002,
-        radius,
-        color: hexToRgba(color, alpha),
-        label: "",
-      });
-    }
-
-    // City center marker: small white dot with tooltip
-    points.push({
+    return {
       lat: city.lat,
       lng: city.lng,
-      altitude: 0.008,
+      altitude: 0.012,
       radius: 0.15,
       color: "rgba(255,255,255,0.85)",
-      label: tooltip,
-    });
-  }
-
-  return points;
+      label,
+    };
+  });
 }
 
 export default function Globe({ data, genreColors }: Props) {
@@ -89,6 +123,18 @@ export default function Globe({ data, genreColors }: Props) {
       .backgroundImageUrl("//unpkg.com/three-globe/example/img/night-sky.png")
       .atmosphereColor("#4da6ff")
       .atmosphereAltitude(0.25)
+      // Heatmap layer configuration
+      .heatmapPoints("points")
+      .heatmapPointLat("lat")
+      .heatmapPointLng("lng")
+      .heatmapPointWeight("weight")
+      .heatmapBandwidth(4.0)
+      .heatmapColorFn((d: object) => makeColorFn((d as GenreHeatmap).color))
+      .heatmapColorSaturation(2.5)
+      .heatmapBaseAltitude(0.005)
+      .heatmapTopAltitude(0.08)
+      .heatmapsTransitionDuration(0)
+      // Points layer: small city center dots with hover tooltips
       .pointAltitude("altitude")
       .pointRadius("radius")
       .pointColor("color")
@@ -120,7 +166,10 @@ export default function Globe({ data, genreColors }: Props) {
   // Update data when snapshot changes
   useEffect(() => {
     if (!globeRef.current) return;
-    globeRef.current.pointsData(buildPoints(data, genreColors));
+    const heatmaps = buildHeatmaps(data, genreColors);
+    const markers = buildCityMarkers(data, genreColors);
+    globeRef.current.heatmapsData(heatmaps);
+    globeRef.current.pointsData(markers);
   }, [data, genreColors]);
 
   return <div ref={containerRef} style={styles.globe} />;
